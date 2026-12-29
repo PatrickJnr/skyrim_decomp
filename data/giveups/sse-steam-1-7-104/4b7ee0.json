@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4b7ee0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Ported sibling body with guessed local cloning-process layout; first real compare reached 200/566 aligned matching bytes, 577/566 B."
+      ],
+      "still_differs": "Candidate is 577/566 B with 200/566 aligned matching bytes; prologue and local NiCloningProcess layout differ.",
+      "suspected_cause": "Guessed local struct layout and stack slot reuse change prologue/register allocation.",
+      "best_similarity": 35.34,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

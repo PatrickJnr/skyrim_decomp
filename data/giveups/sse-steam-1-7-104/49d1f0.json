@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x49d1f0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Single-return switch with case 2/6 fallthrough and a local smart pointer for the case-0 reference release.",
+        "Matched the frame and release path; aligned 302/360 bytes, candidate 349/360 bytes."
+      ],
+      "still_differs": "The match pointer is held in a different register, case 0 branches instead of using conditional moves, and one byte of padding after the helper call is absent.",
+      "suspected_cause": "The original source likely used a different helper signature or matched-pointer expression that changes register allocation in the return-value tail.",
+      "best_similarity": 83.9,
+      "similarity_basis": "aligned matching bytes over 360 target bytes",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

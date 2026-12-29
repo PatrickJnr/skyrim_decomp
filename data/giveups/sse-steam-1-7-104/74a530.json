@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x74a530",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Four compares; final source 397/409 B, best aligned matching 223/409 bytes."
+      ],
+      "still_differs": "Candidate uses rbp frame and extra moves/loads; target omits frame pointer and folds result extraction and tail call.",
+      "suspected_cause": "Source structure around sincos __m128 temporaries and local matrix/offset forces frame pointer and different instruction scheduling.",
+      "best_similarity": 54.5,
+      "similarity_basis": "aligned matching bytes",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

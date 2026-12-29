@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x94fd40",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Four compares: scalar port then explicit SSE intrinsics; best 137/638 aligned bytes, best candidate 635/638 B."
+      ],
+      "still_differs": "Candidate size within 3 B of target, but first instruction schedule and product packing differ; best aligned matching 137/638.",
+      "suspected_cause": "Target code uses a different source-level SSE/source ordering than the ported F4 sibling; register allocation and packing order differ.",
+      "best_similarity": 21.47,
+      "similarity_basis": "aligned matching bytes",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

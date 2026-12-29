@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x681af0",
+  "records": [
+    {
+      "category": "callee-missing",
+      "tried": [
+        "Listing analysis only; no compare run."
+      ],
+      "still_differs": "Not reconstructed; TLS setup and unbound helper calls remained unresolved.",
+      "suspected_cause": "TLS setup and 20-call allocation/AIProcess sequence require unbound helpers.",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

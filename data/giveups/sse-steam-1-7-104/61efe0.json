@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x61efe0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Recognized the RAII string guard from the cleanup funclet; candidate reached 793/800 bytes",
+        "Matched the paired 32-bit reads and the version-11 branch; candidate reached 808/800 bytes",
+        "Tried pointer-part and scoped-branch spellings; best alignment 448/800"
+      ],
+      "still_differs": "The prologue saves, home-slot assignment and several stack offsets differ; target is 800 bytes, best candidate 808 bytes.",
+      "suspected_cause": "The local string guard and version-11 branch spelling change the compiler home-slot and callee-saved allocation.",
+      "best_similarity": 52.88,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

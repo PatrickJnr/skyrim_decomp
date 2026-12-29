@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc6aa80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed the constructor from the existing TagfileOutput layout and helper calls; candidate was 522 of 524 bytes",
+        "Changed key and WrittenType initialization order; candidate grew to 526 bytes with 138 aligned bytes",
+        "Built a zero-initialized WrittenType local and copied it into the array; candidate grew to 547 bytes with 142 aligned bytes"
+      ],
+      "still_differs": "The prologue saves, stack frame size, field-store order and two map-initialization argument loads differ.",
+      "suspected_cause": "The source-level member initialization order and a stack-passed map-initialization flag change the register allocation and zeroing strategy.",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

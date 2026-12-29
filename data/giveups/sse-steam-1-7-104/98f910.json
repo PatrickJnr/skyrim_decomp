@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x98f910",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "rebuilt GPtr/GFxValue guard, Background SaveLoadManager and Entry cleanup from solved units",
+        "moved flags zero-init across branch and changed flag updates to direct request payload fields"
+      ],
+      "still_differs": "candidate is 629 bytes vs 628 target; 536/628 aligned matching bytes; remaining differences are saved register choice, zero-constant register, flag update cmov-vs-branch selection and one nop position",
+      "suspected_cause": "scalar flags variable keeps zero in r14 but compiles flag updates via r8d/cmov instead of target eax/ecx branch shape; direct payload-field updates give target branch shape but lose r14 zero register",
+      "best_distance": 92.0,
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr compare",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "local",
+        "ref": ".local/giveups/sse-steam-1-7-104/98f910/1"
+      }
+    }
+  ]
+}

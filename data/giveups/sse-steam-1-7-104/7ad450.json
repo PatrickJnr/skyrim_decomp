@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7ad450",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Built real PlayerControls ctor with four event-sink bases, singleton, data and four BSTArray members",
+        "Used grouped zero fields and novtable fourth base; reached 634/642 B and 511/642 aligned matching bytes"
+      ],
+      "still_differs": "Eight bytes short: target uses immediate zero stores at 0x48/0x4a/0x4e/0x50, candidate reuses ebp/bp",
+      "suspected_cause": "Exact zero-store encoding and register allocation differ; stopped at four counted attempts and hard compare cap",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "internal",
+      "best_code": {
+        "kind": "local",
+        "ref": ".local/giveups/sse-steam-1-7-104/7ad450/1"
+      }
+    }
+  ]
+}
